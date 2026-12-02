@@ -18,7 +18,7 @@ A collection of SQL queries I wrote while practicing MySQL with the Sakila sampl
 ## How to use
 
 1. Set up the Sakila sample database in MySQL.
-2. Open `sakila_practice.sql` in MySQL Workbench.
+2. Open `Sakila Project.sql` in MySQL Workbench.
 3. Run the queries you want to try.
 
 The queries are for learning and practice. Some results may depend on the version of the Sakila database.

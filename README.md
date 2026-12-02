@@ -7,7 +7,7 @@ A collection of SQL queries I wrote while practicing MySQL with the Sakila sampl
 - Filtering, sorting, and aggregation
 - Joins and subqueries
 - Common table expressions (CTEs)
-- Window functions
+- Window functions 
 - Analysis of films, rentals, customers, stores, and staff
 
 ## Requirements
